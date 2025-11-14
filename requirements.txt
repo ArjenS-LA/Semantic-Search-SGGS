@@ -1,0 +1,14 @@
+pandas>=2.1
+numpy>=1.26
+regex>=2024.4.16
+unicodedata2>=15.1
+pdfminer.six>=20240706
+indic-nlp-library>=0.81
+aksharamukha>=2.1
+sentence-transformers>=3.0
+scikit-learn>=1.4
+fastapi>=0.111
+uvicorn[standard]>=0.30
+pydantic>=2.7
+streamlit>=1.36
+gensim>=4.3

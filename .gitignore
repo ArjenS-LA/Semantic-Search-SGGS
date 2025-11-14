@@ -1,0 +1,17 @@
+cat > .gitignore <<'EOF'
+# venv & caches
+.venv/
+__pycache__/
+*.pyc
+
+# data
+data/raw/*
+!data/raw/.keep
+data/artifacts/
+*.npy
+*.parquet
+
+# misc
+*.log
+.DS_Store
+EOF
